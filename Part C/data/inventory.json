@@ -1,0 +1,20 @@
+[
+  {
+    "eircode": "D16K8K9",
+    "applianceType": "Washing Machine",
+    "brand": "LG",
+    "modelNumber": "MK89-00",
+    "serialNumber": "SMH900000",
+    "purchaseDate": "2020-02-02",
+    "warrantyDate": "2029-02-02"
+  },
+  {
+    "eircode": "D16K8K9",
+    "applianceType": "Washing Machine",
+    "brand": "LG",
+    "modelNumber": "MK850-00",
+    "serialNumber": "MKII9000",
+    "purchaseDate": "2020-02-02",
+    "warrantyDate": "2029-02-02"
+  }
+]

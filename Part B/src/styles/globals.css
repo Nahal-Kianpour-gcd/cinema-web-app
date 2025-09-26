@@ -1,0 +1,159 @@
+body {
+background: linear-gradient(135deg, #fdf5e6, #a0522d, #5c4033);
+background-size: 400% 400%;
+animation: gradientShift 15s ease infinite;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+padding: 0;
+backdrop-filter: blur(4px);
+}
+/* Fullscreen light cream background and center everything */
+.form-wrapper {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 2rem;
+
+background: linear-gradient(
+  135deg,
+  #fdf5e6,       /* Light cream */
+  #a0522d,       /* Medium brown (sienna) */
+  #5c4033        /* Dark brown */
+);
+background-size: 200% 200%;
+
+/* Blurry vibe */
+backdrop-filter: blur(8px);
+-webkit-backdrop-filter: blur(8px);
+}
+
+/* Card with soft border */
+.glow-card {
+  background: white;
+  border: 2px solid #5a3e2b; /* warm brown */
+  box-shadow: 0 10px 25px rgba(90, 40, 0, 0.15);
+  padding: 1rem 2rem 2rem; /* smaller top padding */
+  border-radius: 20px;
+  max-width: 700px;
+  width: 100%;
+}
+
+.glow-card h1 {
+  text-align: center;
+  color: #3e5c3a;
+  font-weight: bold;
+  margin-top: 0.2rem;  /* Minimized top space */
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+
+
+/* Inputs and selects */
+.glow-card input,
+.glow-card select {
+background: #fff;
+color: #333;
+border: 1px solid #3e5c3a; /* match input borders to heading */
+border-radius: 10px;
+padding: 10px;
+width: 100%;
+margin-bottom: 1rem;
+}
+
+.glow-card input::placeholder {
+color: #aaa;
+}
+
+/* Labels */
+.glow-card label {
+color: #3e5c3a; /* match heading */
+margin-bottom: 5px;
+display: block;
+}
+
+/* Button */
+.glow-card button {
+background: #4d3c2f; /* rich brown */
+color: white;
+font-weight: bold;
+border: none;
+width: 100%;
+padding: 10px;
+border-radius: 10px;
+box-shadow: 0 0 8px rgba(90, 62, 43, 0.3);
+transition: all 0.2s ease-in-out;
+
+}
+
+.glow-card button:hover {
+background: #7b553d; /* lighter brown on hover */
+box-shadow: 0 0 12px rgba(90, 62, 43, 0.5);
+}
+
+/* Feedback messages */
+.text-success {
+color: #2e7d32 !important; /* dark green */
+margin-top: 10px;
+white-space: pre-wrap;
+}
+
+.text-danger {
+color: #b22222 !important; /* firebrick red */
+margin-top: 10px;
+}
+
+.glow-card input:focus,
+.glow-card select:focus {
+outline: none !important;
+border: 2px solid #4d3c2f !important;
+box-shadow: 0 0 6px rgba(77, 60, 47, 0.5) !important;
+background-color: #fff;
+}
+
+.nav {
+list-style: none;
+display: flex;
+gap: 1rem;
+padding: 1em;
+background-color: #4d3c2f;
+}
+
+.nav li a {
+color: white;
+font-weight: bold;
+text-decoration: none;
+}
+
+.nav li a:hover {
+text-decoration: underline;
+}
+
+
+/* Home page heading */
+h1 {
+  text-align: center;
+  color: #ffe6cc; 
+  margin-top: 2em;
+  font-size: 2rem;
+}
+
+/* Container to center h1 in the remaining viewport below nav */
+.welcome {
+  height: calc(100vh - 70px); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* glowing centered heading */
+.welcome h1 {
+  color: #fff;
+  font-size: 4rem;
+  text-align: center;
+  text-shadow:
+    0 0 4px #fff,
+    0 0 8px #ffe6cc,
+    0 0 12px #ffe6cc;
+  margin: 0;
+}
